@@ -6,6 +6,7 @@ export interface Project {
   tagline: string;
   problemStatement: string;
   role: string;
+  githubUrl?: string;
   timeline?: string;
   tools: string[];
   skills: string[];
@@ -13,6 +14,8 @@ export interface Project {
   metricsOrFacts: string[];
   disclaimer?: string;
   previewType: 'agri' | 'kanban' | 'attendance';
+  image?: string;
+  scannerImage?: string;
   primaryColor: string;
   accentColor: string;
   overview: string;

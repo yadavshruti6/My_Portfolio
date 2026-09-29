@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
-import { ArrowDown, FileText, Send } from 'lucide-react';
+import { ArrowDown, FileText, Send, ArrowUpRight } from 'lucide-react';
+import { GithubIcon } from './icons/GithubIcon';
 import { Scene3D } from './Scene3D';
 import { PERSONAL_INFO } from '../data/portfolioData';
 
@@ -129,6 +130,30 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume }) => {
               >
                 <Send className="w-3.5 h-3.5" />
                 <span>Let's Connect</span>
+              </a>
+            </div>
+
+            {/* Quick Social & Verified Presence Links */}
+            <div className="flex items-center gap-3 pt-1 text-xs font-mono">
+              <span className="text-[#71717A]">Profiles:</span>
+              <a
+                href={PERSONAL_INFO.linkedin}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white/[0.04] hover:bg-white/[0.1] border border-white/10 hover:border-[#CCFF00]/40 text-[#D4D4D8] hover:text-[#CCFF00] transition-all"
+              >
+                <span>LinkedIn</span>
+                <ArrowUpRight className="w-3 h-3 text-[#71717A]" />
+              </a>
+              <a
+                href={PERSONAL_INFO.github}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white/[0.04] hover:bg-white/[0.1] border border-white/10 hover:border-[#CCFF00]/40 text-[#D4D4D8] hover:text-[#CCFF00] transition-all"
+              >
+                <GithubIcon className="w-3.5 h-3.5 text-[#CCFF00]" />
+                <span>GitHub</span>
+                <ArrowUpRight className="w-3 h-3 text-[#71717A]" />
               </a>
             </div>
 

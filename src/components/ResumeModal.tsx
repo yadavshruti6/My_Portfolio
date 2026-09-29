@@ -144,9 +144,24 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
             {PROJECTS.map((proj) => (
               <div key={proj.id} className="space-y-1 text-xs">
                 <div className="flex flex-col sm:flex-row sm:items-baseline justify-between">
-                  <strong className="text-sm font-semibold text-white">
-                    {proj.title} <span className="font-normal text-xs text-[#A1A1AA]">({proj.role.split('·')[0].trim()})</span>
-                  </strong>
+                  <div className="flex items-center gap-2 flex-wrap">
+                    <strong className="text-sm font-semibold text-white">
+                      {proj.title}
+                    </strong>
+                    <span className="font-normal text-xs text-[#A1A1AA]">
+                      ({proj.role.split('·')[0].trim()})
+                    </span>
+                    {proj.githubUrl && (
+                      <a
+                        href={proj.githubUrl}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="text-[#CCFF00] hover:underline font-mono text-[11px] inline-flex items-center gap-0.5"
+                      >
+                        [GitHub ↗]
+                      </a>
+                    )}
+                  </div>
                   <span className="font-mono text-[11px] text-[#A78BFA]">
                     {proj.techStack?.slice(0, 3).join(', ')}
                   </span>

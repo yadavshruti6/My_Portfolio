@@ -107,6 +107,24 @@ export const FigmaDesignSystem: React.FC = () => {
               </span>
             </div>
 
+            {/* Visual Design System Overview Sheet Image */}
+            <div className="rounded-2xl overflow-hidden border border-white/10 mb-8 shadow-2xl relative group bg-[#121218]">
+              <img
+                src="/images/figma-system.jpg"
+                alt="Figma Design System Architecture & Tokens"
+                className="w-full h-auto object-cover max-h-[380px] group-hover:scale-101 transition-transform duration-500"
+                loading="lazy"
+              />
+              <div className="absolute top-3 left-3 flex items-center gap-2">
+                <span className="badge-lime text-[11px] backdrop-blur-md">
+                  Design Tokens & Component Architecture
+                </span>
+                <span className="px-2.5 py-1 rounded-full bg-black/60 backdrop-blur-md text-[10px] font-mono text-white/80 border border-white/10">
+                  Figma Component Sheet
+                </span>
+              </div>
+            </div>
+
             {/* 3 Interactive Specimen Columns */}
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
               

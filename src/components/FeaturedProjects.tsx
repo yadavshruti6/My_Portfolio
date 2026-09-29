@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { ArrowUpRight, Check, AlertCircle, Droplets, Thermometer, ShieldCheck, Clock, UserCheck, FileText, Camera } from 'lucide-react';
+import { GithubIcon } from './icons/GithubIcon';
 import { PROJECTS } from '../data/portfolioData';
 import type { Project } from '../types/portfolio';
 
@@ -49,6 +50,19 @@ export const FeaturedProjects: React.FC<FeaturedProjectsProps> = ({ onSelectProj
                           {project.number}
                         </span>
                         <div className="flex items-center gap-2">
+                          {project.githubUrl && (
+                            <a
+                              href={project.githubUrl}
+                              target="_blank"
+                              rel="noreferrer"
+                              className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-white/[0.05] hover:bg-white/[0.12] border border-white/10 hover:border-white/25 text-[#D4D4D8] hover:text-[#CCFF00] text-[11px] font-mono transition-all"
+                              title="View GitHub Repository"
+                            >
+                              <GithubIcon className="w-3.5 h-3.5 text-[#CCFF00]" />
+                              <span>GitHub</span>
+                              <ArrowUpRight className="w-3 h-3 text-[#A1A1AA]" />
+                            </a>
+                          )}
                           <span className="badge-lime text-[11px]">
                             {project.role.split('·')[0].trim()}
                           </span>
@@ -120,8 +134,8 @@ export const FeaturedProjects: React.FC<FeaturedProjectsProps> = ({ onSelectProj
                       </div>
                     </div>
 
-                    {/* CTA Trigger Button */}
-                    <div className="mt-8 pt-5 border-t border-white/10">
+                    {/* CTA Trigger Buttons */}
+                    <div className="mt-8 pt-5 border-t border-white/10 space-y-2.5">
                       <button
                         type="button"
                         onClick={() => onSelectProject(project)}
@@ -133,6 +147,19 @@ export const FeaturedProjects: React.FC<FeaturedProjectsProps> = ({ onSelectProj
                           <ArrowUpRight className="w-4 h-4" />
                         </div>
                       </button>
+
+                      {project.githubUrl && (
+                        <a
+                          href={project.githubUrl}
+                          target="_blank"
+                          rel="noreferrer"
+                          className="w-full py-3 px-4 rounded-2xl bg-white/[0.04] hover:bg-white/[0.08] border border-white/10 hover:border-white/20 text-[#D4D4D8] hover:text-white font-mono text-xs font-semibold flex items-center justify-center gap-2 transition-all cursor-pointer group/gh"
+                        >
+                          <GithubIcon className="w-4 h-4 text-[#CCFF00]" />
+                          <span>View Source Code on GitHub</span>
+                          <ArrowUpRight className="w-3.5 h-3.5 text-[#71717A] group-hover/gh:text-[#CCFF00] transition-transform group-hover/gh:translate-x-0.5 group-hover/gh:-translate-y-0.5" />
+                        </a>
+                      )}
 
                       {project.disclaimer && (
                         <p className="mt-2 text-[10px] font-mono text-[#71717A] leading-tight">
@@ -160,10 +187,50 @@ export const FeaturedProjects: React.FC<FeaturedProjectsProps> = ({ onSelectProj
                           </span>
                         </div>
 
-                        <span className="badge-lime text-[10px]">
-                          Interactive Specimen
-                        </span>
+                        <div className="flex items-center gap-2">
+                          {project.githubUrl && (
+                            <a
+                              href={project.githubUrl}
+                              target="_blank"
+                              rel="noreferrer"
+                              className="hidden sm:inline-flex items-center gap-1.5 text-[11px] font-mono text-[#A1A1AA] hover:text-[#CCFF00] transition-colors"
+                              title="Open GitHub Repository"
+                            >
+                              <GithubIcon className="w-3 h-3 text-[#CCFF00]" />
+                              <span>Code</span>
+                              <ArrowUpRight className="w-2.5 h-2.5" />
+                            </a>
+                          )}
+                          <span className="badge-lime text-[10px]">
+                            Interactive Specimen
+                          </span>
+                        </div>
                       </div>
+
+                      {/* High-Fidelity Production UI Mockup Image */}
+                      {project.image && (
+                        <div
+                          onClick={() => onSelectProject(project)}
+                          className="relative rounded-xl overflow-hidden border border-white/10 mb-4 group/screen cursor-pointer shadow-xl bg-[#0B0B0E]"
+                          title="Click to explore full case study"
+                        >
+                          <img
+                            src={project.image}
+                            alt={`${project.title} High-Fidelity UI`}
+                            className="w-full h-auto object-cover group-hover/screen:scale-102 transition-transform duration-500 max-h-[290px]"
+                            loading="lazy"
+                          />
+                          <div className="absolute inset-0 bg-gradient-to-t from-[#0B0B0E]/85 via-transparent to-transparent opacity-0 group-hover/screen:opacity-100 transition-opacity flex items-end justify-between p-3">
+                            <span className="text-xs font-mono text-[#CCFF00] font-semibold flex items-center gap-1.5">
+                              <span>Open Case Study Journey</span>
+                              <ArrowUpRight className="w-3.5 h-3.5" />
+                            </span>
+                            <span className="badge-lime text-[10px]">
+                              Inspect Decisions
+                            </span>
+                          </div>
+                        </div>
+                      )}
 
                       {/* --- PREVIEW 01: AgriSense AI Dashboard --- */}
                       {project.previewType === 'agri' && (

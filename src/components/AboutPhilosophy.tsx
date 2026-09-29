@@ -56,23 +56,45 @@ export const AboutPhilosophy: React.FC = () => {
 
       <div className="max-w-7xl mx-auto px-5 sm:px-8 relative z-10">
         
-        {/* Section Header */}
-        <div className="max-w-3xl mb-16 sm:mb-20">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/[0.04] border border-white/10 text-xs font-mono text-[#A1A1AA] mb-4">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#CCFF00]" />
-            <span>Design Philosophy & Identity</span>
+        {/* Section Header with Designer Portrait */}
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center mb-16 sm:mb-20">
+          <div className="lg:col-span-8 max-w-3xl">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/[0.04] border border-white/10 text-xs font-mono text-[#A1A1AA] mb-4">
+              <span className="w-1.5 h-1.5 rounded-full bg-[#CCFF00]" />
+              <span>Design Philosophy & Identity</span>
+            </div>
+
+            <h2 className="text-3xl sm:text-5xl lg:text-6xl font-display font-bold text-white tracking-tight leading-[1.1]">
+              “I design for people, <br />
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#CCFF00] via-[#A3E635] to-[#8B5CF6]">
+                not just pixels.”
+              </span>
+            </h2>
+
+            <p className="mt-6 text-base sm:text-lg text-[#A1A1AA] leading-relaxed">
+              I am a third-year Electronics and Communication Engineering student at IIIT Kota, graduating in 2027. My engineering background taught me to think about systems, constraints, state machines, and real-world performance. Product design taught me to think about human reassurance, clarity, and the nuance of complete user flows.
+            </p>
           </div>
 
-          <h2 className="text-3xl sm:text-5xl lg:text-6xl font-display font-bold text-white tracking-tight leading-[1.1]">
-            “I design for people, <br />
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#CCFF00] via-[#A3E635] to-[#8B5CF6]">
-              not just pixels.”
-            </span>
-          </h2>
-
-          <p className="mt-6 text-base sm:text-lg text-[#A1A1AA] leading-relaxed">
-            I am a third-year Electronics and Communication Engineering student at IIIT Kota, graduating in 2027. My engineering background taught me to think about systems, constraints, state machines, and real-world performance. Product design taught me to think about human reassurance, clarity, and the nuance of complete user flows.
-          </p>
+          {/* Designer Portrait Card */}
+          <div className="lg:col-span-4 flex justify-center lg:justify-end">
+            <div className="glass-panel p-4 rounded-3xl border border-white/15 max-w-[280px] w-full text-center relative group">
+              <div className="relative rounded-2xl overflow-hidden aspect-square border border-white/10 mb-4 shadow-xl">
+                <img
+                  src="/images/shruti-portrait.jpg"
+                  alt="Shruti Yadav — Product Designer × Software Engineer"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#0B0B0E]/80 via-transparent to-transparent pointer-events-none" />
+                <span className="absolute bottom-2.5 left-2.5 badge-lime text-[10px]">
+                  IIIT Kota '27
+                </span>
+              </div>
+              <h4 className="text-base font-display font-bold text-white">Shruti Yadav</h4>
+              <p className="text-xs font-mono text-[#CCFF00] mt-0.5">Product Designer × Engineer</p>
+              <p className="text-[11px] text-[#A1A1AA] mt-1.5">Open to Bangalore Onsite 6M Internship</p>
+            </div>
+          </div>
         </div>
 
         {/* Bento Grid: 4 Interactive Pillars */}
@@ -111,10 +133,7 @@ export const AboutPhilosophy: React.FC = () => {
 
                 <div className="mt-8 pt-4 border-t border-white/5 flex items-center justify-between text-xs font-mono text-[#71717A]">
                   <span>Pillar 0{idx + 1}</span>
-                  <span className="text-[#CCFF00] flex items-center gap-1 group-hover:translate-x-1 transition-transform">
-                    <span>Verified Craft</span>
-                    <ArrowRight className="w-3.5 h-3.5" />
-                  </span>
+                  <span className="text-[#A1A1AA]">{card.role}</span>
                 </div>
               </div>
             );

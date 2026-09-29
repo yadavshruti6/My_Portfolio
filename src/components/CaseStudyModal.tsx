@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
-import { X, ArrowLeft, CheckCircle2, Info, Terminal, User } from 'lucide-react';
+import { X, ArrowLeft, CheckCircle2, Info, Terminal, User, ArrowUpRight } from 'lucide-react';
+import { GithubIcon } from './icons/GithubIcon';
 import type { Project } from '../types/portfolio';
 
 interface CaseStudyModalProps {
@@ -42,13 +43,27 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({ project, onClose
             </div>
           </div>
 
-          <button
-            onClick={onClose}
-            className="p-1.5 rounded-full hover:bg-white/10 text-[#A1A1AA] hover:text-[#CCFF00] transition-colors cursor-pointer"
-            aria-label="Close Case Study"
-          >
-            <X className="w-5 h-5" />
-          </button>
+          <div className="flex items-center gap-2">
+            {project.githubUrl && (
+              <a
+                href={project.githubUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/[0.06] hover:bg-white/[0.12] border border-white/10 hover:border-white/25 text-xs font-mono text-[#D4D4D8] hover:text-[#CCFF00] transition-colors"
+              >
+                <GithubIcon className="w-3.5 h-3.5 text-[#CCFF00]" />
+                <span>GitHub Repo</span>
+                <ArrowUpRight className="w-3 h-3 text-[#A1A1AA]" />
+              </a>
+            )}
+            <button
+              onClick={onClose}
+              className="p-1.5 rounded-full hover:bg-white/10 text-[#A1A1AA] hover:text-[#CCFF00] transition-colors cursor-pointer"
+              aria-label="Close Case Study"
+            >
+              <X className="w-5 h-5" />
+            </button>
+          </div>
         </div>
 
         {/* Modal Hero Header */}
@@ -60,6 +75,18 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({ project, onClose
             <span className="px-3 py-1 rounded-full bg-white/[0.05] text-xs font-mono text-[#A1A1AA] border border-white/10">
               Lokal Design Target
             </span>
+            {project.githubUrl && (
+              <a
+                href={project.githubUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/[0.05] hover:bg-white/[0.1] border border-white/15 hover:border-[#CCFF00]/40 text-xs font-mono text-white hover:text-[#CCFF00] transition-all"
+              >
+                <GithubIcon className="w-3.5 h-3.5 text-[#CCFF00]" />
+                <span>Repository</span>
+                <ArrowUpRight className="w-3 h-3 text-[#CCFF00]" />
+              </a>
+            )}
           </div>
 
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-display font-bold text-white tracking-tight mb-4">
@@ -286,11 +313,21 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({ project, onClose
                     </div>
                   </div>
 
-                  <div className="lg:col-span-7 bg-[#121218] p-5 rounded-xl border border-white/10 flex flex-col justify-center">
-                    <div className="p-4 bg-[#181822] rounded-lg border border-white/10 space-y-2">
+                  <div className="lg:col-span-7 bg-[#121218] p-3 sm:p-4 rounded-2xl border border-white/10 flex flex-col justify-center overflow-hidden">
+                    {((idx === 2 && project.scannerImage) || project.image) && (
+                      <div className="rounded-xl overflow-hidden border border-white/10 bg-[#0B0B0E] mb-3">
+                        <img
+                          src={(idx === 2 && project.scannerImage) ? project.scannerImage : project.image}
+                          alt={screen.title}
+                          className="w-full h-auto object-cover max-h-[280px] hover:scale-102 transition-transform duration-300"
+                          loading="lazy"
+                        />
+                      </div>
+                    )}
+                    <div className="p-3.5 bg-[#181822] rounded-xl border border-white/10 space-y-1.5">
                       <div className="flex items-center justify-between text-[11px] font-mono text-[#71717A] border-b border-white/10 pb-1.5">
-                        <span>Figma Design Component</span>
-                        <span className="text-[#CCFF00]">High-Fidelity</span>
+                        <span>Figma Design Artifact</span>
+                        <span className="text-[#CCFF00]">Verified High-Fidelity</span>
                       </div>
                       <p className="text-xs font-mono text-[#D4D4D8] italic">
                         "{screen.caption}"
@@ -335,6 +372,20 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({ project, onClose
               <div className="p-2.5 rounded-lg bg-white/[0.03] border border-white/10 font-mono text-[11px] text-[#A1A1AA]">
                 Stack: {project.techStack?.join(' · ')}
               </div>
+              {project.githubUrl && (
+                <div className="pt-1">
+                  <a
+                    href={project.githubUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white/[0.05] hover:bg-white/[0.1] border border-white/15 hover:border-[#CCFF00]/40 text-xs font-mono text-white hover:text-[#CCFF00] transition-all"
+                  >
+                    <GithubIcon className="w-3.5 h-3.5 text-[#CCFF00]" />
+                    <span>Inspect Full Implementation on GitHub</span>
+                    <ArrowUpRight className="w-3 h-3 text-[#A1A1AA]" />
+                  </a>
+                </div>
+              )}
             </div>
           </div>
 

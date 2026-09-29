@@ -142,7 +142,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenResume }) 
               >
                 <div>
                   <span className="text-xs font-semibold text-white block">LinkedIn</span>
-                  <span className="text-[10px] font-mono text-[#71717A]">shruti-yadav</span>
+                  <span className="text-[10px] font-mono text-[#71717A]">shruti-yadav-57108a2a3</span>
                 </div>
                 <ArrowUpRight className="w-3.5 h-3.5 text-[#71717A] group-hover:text-[#CCFF00] group-hover:translate-x-0.5 transition-all" />
               </a>
@@ -155,7 +155,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenResume }) 
               >
                 <div>
                   <span className="text-xs font-semibold text-white block">GitHub</span>
-                  <span className="text-[10px] font-mono text-[#71717A]">shrutiyadav</span>
+                  <span className="text-[10px] font-mono text-[#71717A]">yadavshruti6</span>
                 </div>
                 <ArrowUpRight className="w-3.5 h-3.5 text-[#71717A] group-hover:text-[#CCFF00] group-hover:translate-x-0.5 transition-all" />
               </a>
