@@ -1,32 +1,36 @@
-# React + TypeScript + Vite
+# Shruti Yadav — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Personal portfolio website for **Shruti Yadav** (B.Tech ECE, IIIT Kota, graduating May 2027) — a single-page site presenting three engineering projects as product case studies, plus work experience, skills, and a design-process walkthrough.
 
-Currently, two official plugins are available:
+## What's inside
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Case studies** — AgriSense AI (ML + IoT agriculture platform), Trelloban (collaborative Kanban app), Smart Attendance AI (face-recognition attendance), each with problem statement, user flows, design decisions, and engineering notes.
+- **Experience** — Flask Web Developer Intern @ Edusaint (Oct 2025 – Jan 2026) and Frontend Developer Intern @ TickYourList (Jun – Sep 2025).
+- **Skills** — product design, frontend (React, Next.js, TypeScript, Tailwind), backend & databases (Node, Flask, MySQL, PostgreSQL, MongoDB, Prisma), AI/ML (scikit-learn, InsightFace, LLM applications).
+- **Design process** — Discover → Define → Explore → Prototype → Test → Iterate.
 
-## React Compiler
+All content lives in [`src/data/portfolioData.ts`](src/data/portfolioData.ts).
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech stack
 
-## Expanding the Oxlint configuration
+React 19 · TypeScript · Vite · Tailwind CSS 4 · Framer Motion · Three.js · lucide-react
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
+## Run it
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+npm install
+npm run dev      # local dev server
+npm run build    # production build (tsc + vite build)
+npm run preview  # preview the production build
+npm run lint     # oxlint
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Live site
+
+Not deployed yet. Deploy the production build to Netlify or Vercel and add the URL here.
+
+## Contact
+
+- 💼 [LinkedIn](https://linkedin.com/in/shruti-yadav-57108a2a3)
+- 💻 [GitHub](https://github.com/yadavshruti6)
+- 📧 shrutiyadav7861@gmail.com
