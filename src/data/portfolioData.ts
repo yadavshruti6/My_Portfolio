@@ -15,7 +15,7 @@ export const PERSONAL_INFO = {
   availability: 'Open to Product Design Internships',
   subAvailability: 'Lokal Design Team · Bangalore (6M Onsite)',
   phone: '+91 9555579927',
-  email: 'shrutiyadav7533@gmail.com',
+  email: 'shrutiyadav7861@gmail.com',
   linkedin: 'https://linkedin.com/in/shruti-yadav-57108a2a3',
   github: 'https://github.com/yadavshruti6',
   avatar: '/images/shruti-portrait.jpg',
