@@ -27,7 +27,7 @@ npm run lint     # oxlint
 
 ## Live site
 
-Not deployed yet. Deploy the production build to Netlify or Vercel and add the URL here.
+[https://my-portfolio-tau-three-12.vercel.app](https://my-portfolio-tau-three-12.vercel.app) (Vercel)
 
 ## Contact
 
