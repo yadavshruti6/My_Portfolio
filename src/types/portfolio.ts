@@ -7,6 +7,7 @@ export interface Project {
   problemStatement: string;
   role: string;
   githubUrl?: string;
+  liveUrl?: string;
   timeline?: string;
   tools: string[];
   skills: string[];
