@@ -3,8 +3,9 @@ import { CursorFollower } from './components/CursorFollower';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
 import { FeaturedProjects } from './components/FeaturedProjects';
+import { LiveProjects } from './components/LiveProjects';
+import { CodingProfiles } from './components/CodingProfiles';
 import { AboutPhilosophy } from './components/AboutPhilosophy';
-import { FigmaDesignSystem } from './components/FigmaDesignSystem';
 import { ExperienceTimeline } from './components/ExperienceTimeline';
 import { SkillsBento } from './components/SkillsBento';
 import { EducationAchievements } from './components/EducationAchievements';
@@ -31,29 +32,32 @@ export function App() {
         {/* 3. Hero Section with Three.js 3D Scene */}
         <Hero onOpenResume={() => setResumeOpen(true)} />
 
-        {/* 4. Featured Product Design Case Studies (AgriSense AI, Trelloban, Smart Attendance) */}
+        {/* 4. Featured Engineering Case Studies (AgriSense AI, Trelloban, Smart Attendance) */}
         <FeaturedProjects onSelectProject={(project) => setSelectedProject(project)} />
 
-        {/* 5. About: My Design Philosophy & 6-Step Process */}
+        {/* 5. Live Deployed Projects */}
+        <LiveProjects />
+
+        {/* 6. Coding Profiles (LeetCode, Codeforces, CodeChef, HackerRank) */}
+        <CodingProfiles />
+
+        {/* 7. About: How I Build & 6-Step Process */}
         <AboutPhilosophy />
 
-        {/* 6. Figma & Design System Showcase: Inside My Design Toolkit */}
-        <FigmaDesignSystem />
-
-        {/* 7. Experience: Vertical Glowing Timeline & Design Feasibility */}
+        {/* 8. Experience: Vertical Glowing Timeline & Engineering Relevance */}
         <ExperienceTimeline />
 
-        {/* 8. Skills Bento Grid */}
+        {/* 9. Skills Bento Grid */}
         <SkillsBento />
 
-        {/* 9. Achievements & Education (IIIT Kota B.Tech & St. Thomas) */}
+        {/* 10. Achievements, Education & Certifications (IIIT Kota B.Tech & St. Thomas) */}
         <EducationAchievements />
 
-        {/* 10. Contact: Let's create products people love to use */}
+        {/* 11. Contact: Let's build software that ships */}
         <ContactSection onOpenResume={() => setResumeOpen(true)} />
       </main>
 
-      {/* 11. Footer */}
+      {/* 12. Footer */}
       <Footer />
 
       {/* Interactive Case Study Modal */}
