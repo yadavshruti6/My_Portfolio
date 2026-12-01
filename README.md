@@ -1,6 +1,6 @@
 # Shruti Yadav — Portfolio
 
-Personal portfolio website for **Shruti Yadav** (B.Tech ECE, IIIT Kota, graduating May 2027) — a single-page site presenting three engineering projects as product case studies, plus work experience, skills, and a design-process walkthrough.
+Personal portfolio website for **Shruti Yadav** (B.Tech ECE, IIIT Kota, graduating May 2027) — a single-page site presenting engineering projects, live deployments, coding profiles, work experience, skills, and a build-process walkthrough.
 
 **Live site:** https://my-portfolio-tau-three-12.vercel.app
 
@@ -8,10 +8,13 @@ Personal portfolio website for **Shruti Yadav** (B.Tech ECE, IIIT Kota, graduati
 
 ## What's inside
 
-- **Case studies** — AgriSense AI (ML + IoT agriculture platform), Trelloban (collaborative Kanban app), Smart Attendance AI (face-recognition attendance), each with problem statement, user flows, design decisions, and engineering notes.
+- **Case studies** — AgriSense AI (ML + IoT agriculture platform), Trelloban (collaborative Kanban app, live demo), Smart Attendance AI (face-recognition attendance), each with problem statement, user flows, engineering decisions, and implementation notes.
+- **Live projects** — 11 deployed projects with live demo + source links (Rodic, ReviewPilot, NexusHire, Student-IQ, BoloFasal, Analytics Dashboard, Launchify, Solar System, REST API Client, Smart User Registration, RSVR).
+- **Coding profiles** — LeetCode 887 solved (425 Medium, 125 Hard), Top 60.58% in contests, rating 1,455; plus Codeforces, CodeChef, HackerRank.
 - **Experience** — Flask Web Developer Intern @ Edusaint (Oct 2025 – Jan 2026) and Frontend Developer Intern @ TickYourList (Jun – Sep 2025).
-- **Skills** — product design, frontend (React, Next.js, TypeScript, Tailwind), backend & databases (Node, Flask, MySQL, PostgreSQL, MongoDB, Prisma), AI/ML (scikit-learn, InsightFace, LLM applications — fundamentals).
-- **Design process** — Discover → Define → Explore → Prototype → Test → Iterate.
+- **Skills** — programming languages (C, C++, Python, Java, JavaScript, TypeScript, SQL), frontend (React, Next.js, Tailwind), backend & databases (Node, Flask, MySQL, PostgreSQL, MongoDB, Prisma), AI/ML (scikit-learn, InsightFace, LLM applications — fundamentals).
+- **Certifications** — Edusaint + TickYourList internship certificates, Flipkart GRiD 6.0 + DevQuest (IIT Jodhpur) participation.
+- **Build process** — Discover → Define → Explore → Prototype → Test → Iterate.
 
 All content lives in [`src/data/portfolioData.ts`](src/data/portfolioData.ts).
 
