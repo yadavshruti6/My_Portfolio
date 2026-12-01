@@ -65,7 +65,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume }) => {
             {/* Top Availability Eyebrow */}
             <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-white/[0.04] border border-white/10 text-xs font-mono text-[#A1A1AA]">
               <span className="w-2 h-2 rounded-full bg-[#CCFF00] shadow-[0_0_8px_#CCFF00]" />
-              <span>Available for 6-Month Onsite Internship · Lokal, Bangalore</span>
+              <span>Available immediately for full-time roles · Open to relocate</span>
             </div>
 
             {/* Candidate Name & Title */}
@@ -75,13 +75,13 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume }) => {
               </p>
               
               <h1 className="text-4xl sm:text-6xl lg:text-6.5xl font-display font-bold text-white tracking-tight leading-[1.08]">
-                Designing thoughtful <br />
+                Building real <br />
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-white via-[#F4F3EF] to-[#A1A1AA]">
-                  experiences.
+                  software.
                 </span> <br />
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#CCFF00] via-[#D4FF00] to-[#8B5CF6]">
-                  Engineering
-                </span> them into reality.
+                  Shipping
+                </span> it to production.
               </h1>
             </div>
 
@@ -159,34 +159,34 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume }) => {
 
           </div>
 
-          {/* Right Column: Interactive 3D Canvas & Figma Card Overlay */}
+          {/* Right Column: Interactive 3D Canvas & LeetCode Card Overlay */}
           <div className="lg:col-span-5 relative w-full flex items-center justify-center">
             
             {/* Three.js Interactive 3D Canvas */}
             <Scene3D />
 
-            {/* Floating Glassmorphism Figma Card Overlay */}
+            {/* Floating Glassmorphism LeetCode Card Overlay */}
             <div className="absolute -bottom-4 right-2 sm:right-6 glass-panel rounded-2xl p-4 sm:p-5 shadow-2xl max-w-[280px] sm:max-w-[310px] space-y-3 pointer-events-auto border border-white/15 animate-fade-in">
               <div className="flex items-center justify-between text-[11px] font-mono pb-2 border-b border-white/10">
                 <span className="flex items-center gap-1.5 text-[#CCFF00]">
                   <span className="w-2 h-2 rounded-full bg-[#CCFF00] shadow-[0_0_6px_#CCFF00]" />
-                  Figma.prototype
+                  LeetCode · 887 solved
                 </span>
-                <span className="text-[#71717A]">100% Zoom</span>
+                <span className="text-[#71717A]">Top 60.58%</span>
               </div>
 
               <div className="space-y-1">
                 <h5 className="text-xs font-semibold text-white">
-                  Atomic Design Token System
+                  425 Medium · 125 Hard · Contest rating 1,455
                 </h5>
                 <p className="text-[11px] text-[#A1A1AA] leading-snug">
-                  Spacing scale (8pt), dark mode tokens, and state machines mapped to React props.
+                  Data structures &amp; algorithms in C++ — 1,408 submissions in the past year.
                 </p>
               </div>
 
               <div className="flex items-center justify-between pt-1 text-[10px] font-mono text-[#71717A]">
-                <span>Prisma Relational Models</span>
-                <span className="text-[#A78BFA]">Next.js Handoff</span>
+                <span>Primary language: C++</span>
+                <span className="text-[#A78BFA]">DSA · Verified</span>
               </div>
             </div>
 
@@ -198,7 +198,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume }) => {
         <div className="pt-12 sm:pt-16 flex items-center justify-between text-xs font-mono text-[#71717A] border-t border-white/5 mt-8">
           <div className="flex items-center gap-2">
             <span className="w-1.5 h-1.5 rounded-full bg-[#CCFF00]" />
-            <span>Product Designer × Software Engineer</span>
+            <span>Software Engineer · Full-Stack Developer</span>
           </div>
           <a
             href="#work"

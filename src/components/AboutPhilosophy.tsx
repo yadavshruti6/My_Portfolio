@@ -7,14 +7,14 @@ export const AboutPhilosophy: React.FC = () => {
 
   const bentoCards = [
     {
-      title: 'User-First Product Design',
+      title: 'User-First Engineering',
       role: 'Core Empathy',
-      desc: 'Mapping complete user journeys and reducing cognitive friction before touching vectors. Prioritizing clarity, legible typography, and intuitive mental models.',
+      desc: 'Mapping complete user journeys and reducing cognitive friction before writing code. Prioritizing clarity, legible typography, and intuitive mental models.',
       icon: Palette,
       color: 'text-[#CCFF00]',
       borderHover: 'hover:border-[#CCFF00]/40',
       bgGlow: 'bg-[#CCFF00]/[0.02]',
-      tag: 'Figma & IA',
+      tag: 'UX & Systems',
     },
     {
       title: 'Engineering Execution',
@@ -27,9 +27,9 @@ export const AboutPhilosophy: React.FC = () => {
       tag: 'TypeScript & APIs',
     },
     {
-      title: 'Design Systems & Tokens',
+      title: 'Component Systems & Reuse',
       role: 'Systemic Scale',
-      desc: 'Building atomic component libraries, strict 8pt spatial rhythm scales, semantic color tokens, and accessible WCAG contrast compliance for web and mobile.',
+      desc: 'Building reusable component libraries, strict 8pt spatial rhythm scales, semantic color tokens, and accessible WCAG contrast compliance for web and mobile.',
       icon: Layers,
       color: 'text-[#38BDF8]',
       borderHover: 'hover:border-[#38BDF8]/40',
@@ -39,7 +39,7 @@ export const AboutPhilosophy: React.FC = () => {
     {
       title: 'Cross-Disciplinary Bridge',
       role: 'PM & Dev Alignment',
-      desc: 'Speaking the language of both PMs and backend engineers. Translating business objectives into pixel-crafted experiences while ensuring code feasibility.',
+      desc: 'Speaking the language of both PMs and backend engineers. Translating business objectives into working software while ensuring code feasibility.',
       icon: Users,
       color: 'text-[#F472B6]',
       borderHover: 'hover:border-[#F472B6]/40',
@@ -61,18 +61,18 @@ export const AboutPhilosophy: React.FC = () => {
           <div className="lg:col-span-8 max-w-3xl">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/[0.04] border border-white/10 text-xs font-mono text-[#A1A1AA] mb-4">
               <span className="w-1.5 h-1.5 rounded-full bg-[#CCFF00]" />
-              <span>Design Philosophy & Identity</span>
+              <span>About & How I Build</span>
             </div>
 
             <h2 className="text-3xl sm:text-5xl lg:text-6xl font-display font-bold text-white tracking-tight leading-[1.1]">
-              “I design for people, <br />
+              “I build real software <br />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#CCFF00] via-[#A3E635] to-[#8B5CF6]">
-                not just pixels.”
+                for real users.”
               </span>
             </h2>
 
             <p className="mt-6 text-base sm:text-lg text-[#A1A1AA] leading-relaxed">
-              I am a third-year Electronics and Communication Engineering student at IIIT Kota, graduating in 2027. My engineering background taught me to think about systems, constraints, state machines, and real-world performance. Product design taught me to think about human reassurance, clarity, and the nuance of complete user flows.
+              I am a final-year B.Tech Electronics and Communication Engineering student at IIIT Kota, graduating in May 2027. My engineering background taught me to think about systems, constraints, state machines, and real-world performance — and my internships taught me to ship production code under real deadlines.
             </p>
           </div>
 
@@ -82,7 +82,7 @@ export const AboutPhilosophy: React.FC = () => {
               <div className="relative rounded-2xl overflow-hidden aspect-square border border-white/10 mb-4 shadow-xl">
                 <img
                   src="/images/shruti-portrait.jpg"
-                  alt="Shruti Yadav — Product Designer × Software Engineer"
+                  alt="Shruti Yadav — Software Engineer"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#0B0B0E]/80 via-transparent to-transparent pointer-events-none" />
@@ -91,8 +91,8 @@ export const AboutPhilosophy: React.FC = () => {
                 </span>
               </div>
               <h4 className="text-base font-display font-bold text-white">Shruti Yadav</h4>
-              <p className="text-xs font-mono text-[#CCFF00] mt-0.5">Product Designer × Engineer</p>
-              <p className="text-[11px] text-[#A1A1AA] mt-1.5">Open to Bangalore Onsite 6M Internship</p>
+              <p className="text-xs font-mono text-[#CCFF00] mt-0.5">Software Engineer</p>
+              <p className="text-[11px] text-[#A1A1AA] mt-1.5">Available immediately · Full-time SDE</p>
             </div>
           </div>
         </div>
@@ -147,10 +147,10 @@ export const AboutPhilosophy: React.FC = () => {
               Systemic Workflow //
             </span>
             <h3 className="text-2xl sm:text-4xl font-display font-bold text-white tracking-tight">
-              My 6-Step Design Process
+              My 6-Step Build Process
             </h3>
             <p className="text-xs sm:text-sm text-[#A1A1AA] mt-2">
-              From ambiguous user friction to production-ready design tokens and validated React components.
+              From ambiguous user friction to production-ready code and validated React components.
             </p>
           </div>
 

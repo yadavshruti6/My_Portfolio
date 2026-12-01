@@ -17,7 +17,7 @@ export const Footer: React.FC = () => {
               {PERSONAL_INFO.name}
             </h4>
             <p className="text-xs font-mono text-[#A1A1AA]">
-              Product Designer × Software Engineer · 2026
+              Software Engineer · Full-Stack Developer · 2026
             </p>
           </div>
 
@@ -64,7 +64,7 @@ export const Footer: React.FC = () => {
             Designed with intention. Engineered with precision.
           </p>
           <p>
-            Tailored specifically for the Lokal Design Team · Bangalore (6 Months Onsite)
+            Available immediately for full-time Software Engineer roles
           </p>
         </div>
 

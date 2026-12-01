@@ -33,7 +33,7 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
               <ArrowLeft className="w-5 h-5" />
             </button>
             <span className="text-sm font-semibold font-mono text-white">
-              Shruti_Yadav_Resume_Lokal.pdf
+              Shruti_Yadav_Resume.pdf
             </span>
           </div>
 
@@ -70,7 +70,7 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
             <div className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-xs font-mono text-[#A1A1AA]">
               <span>📞 {PERSONAL_INFO.phone}</span>
               <span>✉️ {PERSONAL_INFO.email}</span>
-              <span>📍 Kota / Bangalore, India</span>
+              <span>📍 Kota, Rajasthan, India</span>
               <a href={PERSONAL_INFO.linkedin} target="_blank" rel="noreferrer" className="text-[#CCFF00] underline">
                 LinkedIn
               </a>
@@ -181,12 +181,12 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
           {/* Technical & Design Toolkit */}
           <div className="space-y-3">
             <h3 className="text-xs font-mono uppercase tracking-widest text-[#CCFF00] font-semibold border-b border-white/10 pb-1">
-              Technical & Design Toolkit
+              Technical Skills
             </h3>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs font-mono">
               <div>
-                <strong className="text-white">Product Design: </strong>
-                <span className="text-[#A1A1AA]">Figma, User Flows, Wireframing, Prototyping, Visual Hierarchy, Design Systems, Interaction Design</span>
+                <strong className="text-white">Programming Languages: </strong>
+                <span className="text-[#A1A1AA]">C, C++, Python, Java, JavaScript, TypeScript, SQL</span>
               </div>
               <div>
                 <strong className="text-white">Frontend: </strong>
@@ -208,7 +208,7 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
         {/* Modal Footer */}
         <div className="px-6 py-4 bg-[#14141E] border-t border-white/10 flex items-center justify-between">
           <span className="text-xs font-mono text-[#71717A]">
-            Candidate for Product Design Intern · Lokal, Bangalore
+            Candidate for Software Engineer · Available immediately for full-time roles
           </span>
           <button
             onClick={onClose}

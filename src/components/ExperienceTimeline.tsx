@@ -88,7 +88,7 @@ export const ExperienceTimeline: React.FC = () => {
                     <div className="p-4.5 rounded-2xl bg-[#CCFF00]/[0.04] border border-[#CCFF00]/25 space-y-1.5">
                       <span className="text-[11px] font-mono font-bold text-[#CCFF00] uppercase tracking-wider flex items-center gap-1.5">
                         <Sparkles className="w-3.5 h-3.5" />
-                        Why this elevates my Product Design craft:
+                        Why this matters as an engineer:
                       </span>
                       <p className="text-xs sm:text-sm text-[#D4D4D8] leading-relaxed">
                         {exp.designRelevance}

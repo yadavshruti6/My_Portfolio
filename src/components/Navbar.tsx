@@ -79,7 +79,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenResume }) => {
                 {PERSONAL_INFO.name}
               </span>
               <span className="text-[10px] sm:text-[11px] font-mono text-[#A1A1AA]">
-                Product Designer × Engineer
+                Software Engineer
               </span>
             </div>
           </a>
@@ -90,7 +90,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenResume }) => {
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#CCFF00] opacity-75"></span>
               <span className="relative inline-flex rounded-full h-2 w-2 bg-[#CCFF00]"></span>
             </span>
-            <span>Open to Internships · Lokal Design</span>
+            <span>Available now · Full-time SDE</span>
           </div>
 
           {/* Floating Navigation Pill */}
@@ -189,10 +189,10 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenResume }) => {
               <div className="flex items-center gap-2">
                 <span className="w-2 h-2 rounded-full bg-[#CCFF00]" />
                 <span className="text-xs font-mono text-[#A1A1AA]">
-                  Lokal Bangalore Design Opportunity
+                  Software Engineer · Available immediately
                 </span>
               </div>
-              <span className="text-[10px] font-mono text-[#71717A]">6M Onsite</span>
+              <span className="text-[10px] font-mono text-[#71717A]">Full-time</span>
             </div>
 
             <nav className="flex flex-col gap-1">

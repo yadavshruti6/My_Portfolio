@@ -1,9 +1,9 @@
 import React from 'react';
-import { Palette, Terminal, Database, Sparkles } from 'lucide-react';
+import { Code2, Terminal, Database, Sparkles } from 'lucide-react';
 import { SKILL_CATEGORIES } from '../data/portfolioData';
 
 export const SkillsBento: React.FC = () => {
-  const categoryIcons = [Palette, Terminal, Database, Sparkles];
+  const categoryIcons = [Code2, Terminal, Database, Sparkles];
 
   return (
     <section id="skills" className="py-24 sm:py-32 border-b border-white/10 bg-[#0B0B0E]">
@@ -14,10 +14,10 @@ export const SkillsBento: React.FC = () => {
           <div>
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/[0.04] border border-white/10 text-xs font-mono text-[#A1A1AA] mb-4">
               <span className="w-1.5 h-1.5 rounded-full bg-[#CCFF00]" />
-              <span>Technical & Design Inventory</span>
+              <span>Technical Inventory</span>
             </div>
             <h2 className="text-3xl sm:text-5xl lg:text-6xl font-display font-bold text-white tracking-tight">
-              Skills Bento Grid
+              Skills & Tools
             </h2>
           </div>
           <p className="mt-4 md:mt-0 text-sm sm:text-base text-[#A1A1AA] max-w-md font-normal">

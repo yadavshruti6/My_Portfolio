@@ -1,6 +1,6 @@
 import React from 'react';
-import { GraduationCap, Award, CheckCircle2, Star } from 'lucide-react';
-import { PERSONAL_INFO } from '../data/portfolioData';
+import { GraduationCap, Award, CheckCircle2, Star, ArrowUpRight } from 'lucide-react';
+import { PERSONAL_INFO, CERTIFICATES } from '../data/portfolioData';
 
 export const EducationAchievements: React.FC = () => {
   return (
@@ -50,11 +50,11 @@ export const EducationAchievements: React.FC = () => {
           </div>
 
           <div className="glass-panel rounded-2xl p-5 border border-white/10 space-y-1">
-            <span className="text-[11px] font-mono text-[#71717A] uppercase">Production Features</span>
+            <span className="text-[11px] font-mono text-[#71717A] uppercase">LeetCode Solved</span>
             <div className="text-2xl sm:text-3xl font-display font-bold text-[#38BDF8]">
-              30+ Screens
+              887
             </div>
-            <p className="text-xs text-[#A1A1AA]">User-facing flows deployed</p>
+            <p className="text-xs text-[#A1A1AA]">425 Medium · 125 Hard · Top 60.58%</p>
           </div>
         </div>
 
@@ -93,7 +93,7 @@ export const EducationAchievements: React.FC = () => {
 
             <div className="p-3.5 rounded-xl bg-white/[0.02] border border-white/5 text-xs text-[#A1A1AA] flex items-center gap-2">
               <CheckCircle2 className="w-4 h-4 text-[#CCFF00] shrink-0" />
-              <span>Full-time student available for 6-month onsite internship in Bangalore</span>
+              <span>Available immediately for full-time joining · B.Tech ECE, graduating May 2027</span>
             </div>
           </div>
 
@@ -137,6 +137,43 @@ export const EducationAchievements: React.FC = () => {
             </div>
           </div>
 
+        </div>
+
+        {/* Certifications */}
+        <div className="mt-16 pt-10 border-t border-white/10">
+          <div className="flex items-center gap-3 mb-8">
+            <div className="w-10 h-10 rounded-2xl bg-white/[0.05] border border-white/10 flex items-center justify-center text-[#CCFF00]">
+              <Award className="w-5 h-5" />
+            </div>
+            <div>
+              <h3 className="text-xl sm:text-2xl font-display font-bold text-white tracking-tight">
+                Certifications
+              </h3>
+              <p className="text-xs text-[#A1A1AA]">Internship certificates and competition participation</p>
+            </div>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            {CERTIFICATES.map((cert) => (
+              <a
+                key={cert.name}
+                href={cert.url}
+                target="_blank"
+                rel="noreferrer"
+                className="glass-panel rounded-2xl p-5 border border-white/10 flex items-start justify-between gap-3 hover:border-[#CCFF00]/40 transition-all group"
+              >
+                <div>
+                  <span className="text-sm font-semibold text-white group-hover:text-[#CCFF00] transition-colors block">
+                    {cert.name}
+                  </span>
+                  <span className="text-xs text-[#A1A1AA] block mt-1">
+                    {cert.issuer} · {cert.detail}
+                  </span>
+                </div>
+                <ArrowUpRight className="w-4 h-4 text-[#71717A] group-hover:text-[#CCFF00] shrink-0 mt-0.5 transition-all" />
+              </a>
+            ))}
+          </div>
         </div>
 
       </div>

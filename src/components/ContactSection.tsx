@@ -35,7 +35,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenResume }) 
     setFormError('');
 
     // Open mailto with prefilled details directly from form
-    const subject = encodeURIComponent(`Design Inquiry from ${formName} (Lokal)`);
+    const subject = encodeURIComponent(`Software Engineer opportunity — ${formName}`);
     const body = encodeURIComponent(`Name: ${formName}\nEmail: ${formEmail}\n\nMessage:\n${formMessage}`);
     window.location.href = `mailto:${PERSONAL_INFO.email}?subject=${subject}&body=${body}`;
     setFormSubmitted(true);
@@ -52,20 +52,20 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenResume }) 
         {/* Availability Badge */}
         <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/[0.04] border border-white/10 text-xs font-mono text-[#A1A1AA] mb-6">
           <span className="w-2 h-2 rounded-full bg-[#CCFF00] shadow-[0_0_8px_#CCFF00]" />
-          <span>Available for 6-Month Onsite Internship in Bangalore</span>
+          <span>Available immediately for full-time roles · Open to relocate</span>
         </div>
 
         {/* Large Headline */}
         <div className="max-w-4xl space-y-4 mb-16">
           <h2 className="text-4xl sm:text-6xl lg:text-7xl font-display font-bold text-white tracking-tight leading-[1.05]">
-            “Let’s create products <br />
+            “Let’s build software <br />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#CCFF00] via-[#D4FF00] to-[#8B5CF6]">
-              people love to use.”
+              that ships.”
             </span>
           </h2>
 
           <p className="text-base sm:text-xl text-[#A1A1AA] font-normal leading-relaxed max-w-2xl">
-            Open to Product Design Internships and opportunities at the intersection of user experience and engineering craft.
+            Open to full-time Software Engineer / Full-Stack roles. B.Tech ECE, IIIT Kota, graduating May 2027.
           </p>
         </div>
 
@@ -81,7 +81,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenResume }) 
                   Direct Email
                 </span>
                 <a
-                  href={`mailto:${PERSONAL_INFO.email}?subject=Product%20Design%20Internship%20Inquiry%20-%20Lokal`}
+                  href={`mailto:${PERSONAL_INFO.email}?subject=Software%20Engineer%20Opportunity`}
                   className="text-lg sm:text-xl font-medium text-white hover:text-[#CCFF00] transition-colors"
                 >
                   {PERSONAL_INFO.email}
@@ -100,7 +100,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenResume }) 
                 </button>
 
                 <a
-                  href={`mailto:${PERSONAL_INFO.email}?subject=Product%20Design%20Internship%20Inquiry%20-%20Lokal`}
+                  href={`mailto:${PERSONAL_INFO.email}?subject=Software%20Engineer%20Opportunity`}
                   className="px-4 py-2.5 rounded-xl bg-[#CCFF00] text-[#0B0B0E] text-xs font-mono font-bold hover:bg-[#B8EE30] transition-all flex items-center gap-1.5 shadow-[0_0_15px_rgba(204,255,0,0.25)] cursor-pointer"
                 >
                   <span>Send Email</span>
@@ -181,7 +181,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenResume }) 
               Send a Direct Message
             </h3>
             <p className="text-xs text-[#A1A1AA] mb-6">
-              Connect directly regarding the Lokal Product Design Intern opportunity or creative collaboration.
+              Connect directly regarding a Software Engineer / Full-Stack opportunity.
             </p>
 
             <form onSubmit={handleFormSubmit} className="space-y-4">
@@ -192,7 +192,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenResume }) 
                 <input
                   type="text"
                   required
-                  placeholder="e.g. Design Lead @ Lokal"
+                  placeholder="e.g. Hiring Manager @ Company"
                   value={formName}
                   onChange={(e) => setFormName(e.target.value)}
                   className="w-full px-4 py-2.5 rounded-xl bg-[#0B0B0E] border border-white/15 text-xs text-white placeholder-white/30 font-mono focus:border-[#CCFF00] focus:ring-1 focus:ring-[#CCFF00]/30 transition-all"
@@ -220,7 +220,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenResume }) 
                 <textarea
                   required
                   rows={4}
-                  placeholder="Hi Shruti, we'd like to discuss the Product Design Intern role..."
+                  placeholder="Hi Shruti, we'd like to discuss a Software Engineer role..."
                   value={formMessage}
                   onChange={(e) => setFormMessage(e.target.value)}
                   className="w-full px-4 py-2.5 rounded-xl bg-[#0B0B0E] border border-white/15 text-xs text-white placeholder-white/30 font-sans focus:border-[#CCFF00] focus:ring-1 focus:ring-[#CCFF00]/30 transition-all resize-none"

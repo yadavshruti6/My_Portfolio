@@ -20,14 +20,14 @@ export const FeaturedProjects: React.FC<FeaturedProjectsProps> = ({ onSelectProj
           <div>
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/[0.04] border border-white/10 text-xs font-mono text-[#A1A1AA] mb-4">
               <span className="w-1.5 h-1.5 rounded-full bg-[#CCFF00]" />
-              <span>Flagship Product Case Studies</span>
+              <span>Featured Engineering Projects</span>
             </div>
             <h2 className="text-3xl sm:text-5xl lg:text-6xl font-display font-bold text-white tracking-tight">
               Featured Work
             </h2>
           </div>
           <p className="mt-4 md:mt-0 text-sm sm:text-base text-[#A1A1AA] max-w-md font-normal">
-            Deep-dive product design case studies demonstrating complete user flows, information architecture, design systems, and frontend engineering reality.
+            Full-stack projects I designed and engineered end to end — with live deployments, real backends, and production code.
           </p>
         </div>
 
@@ -147,6 +147,18 @@ export const FeaturedProjects: React.FC<FeaturedProjectsProps> = ({ onSelectProj
                           <ArrowUpRight className="w-4 h-4" />
                         </div>
                       </button>
+
+                      {project.liveUrl && (
+                        <a
+                          href={project.liveUrl}
+                          target="_blank"
+                          rel="noreferrer"
+                          className="w-full py-3 px-4 rounded-2xl bg-[#CCFF00] hover:bg-[#B8EE30] text-[#0B0B0E] font-mono text-xs font-bold flex items-center justify-center gap-2 transition-all cursor-pointer shadow-[0_0_20px_rgba(204,255,0,0.2)]"
+                        >
+                          <span>Open Live Demo</span>
+                          <ArrowUpRight className="w-3.5 h-3.5" />
+                        </a>
+                      )}
 
                       {project.githubUrl && (
                         <a

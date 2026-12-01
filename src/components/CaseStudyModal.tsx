@@ -73,7 +73,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({ project, onClose
               {project.role}
             </span>
             <span className="px-3 py-1 rounded-full bg-white/[0.05] text-xs font-mono text-[#A1A1AA] border border-white/10">
-              Lokal Design Target
+              Engineering Case Study
             </span>
             {project.githubUrl && (
               <a
@@ -85,6 +85,17 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({ project, onClose
                 <GithubIcon className="w-3.5 h-3.5 text-[#CCFF00]" />
                 <span>Repository</span>
                 <ArrowUpRight className="w-3 h-3 text-[#CCFF00]" />
+              </a>
+            )}
+            {project.liveUrl && (
+              <a
+                href={project.liveUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#CCFF00] text-[#0B0B0E] text-xs font-mono font-bold hover:bg-[#B8EE30] transition-all"
+              >
+                <span>Live Demo</span>
+                <ArrowUpRight className="w-3 h-3" />
               </a>
             )}
           </div>
@@ -326,7 +337,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({ project, onClose
                     )}
                     <div className="p-3.5 bg-[#181822] rounded-xl border border-white/10 space-y-1.5">
                       <div className="flex items-center justify-between text-[11px] font-mono text-[#71717A] border-b border-white/10 pb-1.5">
-                        <span>Figma Design Artifact</span>
+                        <span>High-Fidelity Screen</span>
                         <span className="text-[#CCFF00]">Verified High-Fidelity</span>
                       </div>
                       <p className="text-xs font-mono text-[#D4D4D8] italic">
@@ -395,7 +406,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({ project, onClose
               Reflection & Honest Framing
             </span>
             <h4 className="text-lg font-serif italic text-white">
-              What this project taught me as a Product Designer
+              What this project taught me as an engineer
             </h4>
             <p className="text-sm text-[#D4D4D8] leading-relaxed">
               {project.reflection}
@@ -410,7 +421,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({ project, onClose
         {/* Modal Footer */}
         <div className="px-6 sm:px-12 py-5 bg-[#121218] border-t border-white/10 flex items-center justify-between">
           <span className="text-xs font-mono text-[#A1A1AA]">
-            Shruti Yadav · Tailored for Lokal Bangalore Design Team
+            Shruti Yadav · Software Engineer · IIIT Kota ’27
           </span>
           <button
             onClick={onClose}
